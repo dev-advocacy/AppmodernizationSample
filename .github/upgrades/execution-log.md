@@ -7,6 +7,7 @@ Status: Complete
 
 Success - Prerequisites verified, .NET 10.0 SDK ready for upgrade
 
+<<<<<<< HEAD
 
 ## [2025-12-19 13:21] TASK-002: Atomic framework and package upgrade with compilation fixes
 
@@ -63,3 +64,5 @@ Status: Complete
 
 Success - Validation complete, application starts successfully, all security vulnerabilities resolved
 
+=======
+>>>>>>> upgrade-to-NET10-1
