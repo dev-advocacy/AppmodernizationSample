@@ -1,0 +1,2374 @@
+{
+  "settings": {
+    "components": {
+      "code": false,
+      "binaries": false
+    },
+    "targetId": "net10.0",
+    "targetDisplayName": ".NETCoreApp,Version=v10.0"
+  },
+  "analysisStartTime": "2025-12-19T12:01:49.5537872Z",
+  "analysisEndTime": "2025-12-19T12:01:49.8980603Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 1,
+      "issues": 11,
+      "incidents": 98,
+      "effort": 98
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 78,
+        "Optional": 7,
+        "Potential": 13,
+        "Information": 0
+      },
+      "category": {
+        "NuGet": 30,
+        "Project": 1,
+        "Api": 67
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+      "startingProject": true,
+      "issues": 9,
+      "storyPoints": 98,
+      "properties": {
+        "appName": "WebApp-Storage-DotNet",
+        "projectKind": "AspNetCore",
+        "frameworks": [
+          "net48"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "numberOfFiles": 37,
+        "numberOfCodeFiles": 10,
+        "linesTotal": 22934,
+        "linesOfCode": 433,
+        "totalApiScanned": 220,
+        "minLinesOfCodeToChange": 67,
+        "maxLinesOfCodeToChange": 67
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "02a42cc3-3399-4714-ad08-e1cc77be1d23",
+          "ruleId": "NuGet.0002",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Antlr, 3.4.1.9004\n\nRecommendation:\n\nRemove Antlr, and replace with new package Antlr4 4.6.6",
+              "protected": "Antlr, 3.4.1.9004\n\nRecommendation:\n\nRemove Antlr, and replace with new package Antlr4 4.6.6"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Antlr, 3.4.1.9004\n\nRecommendation:\n\nRemove Antlr, and replace with new package Antlr4 4.6.6",
+            "protectedSnippet": "Antlr, 3.4.1.9004\n\nRecommendation:\n\nRemove Antlr, and replace with new package Antlr4 4.6.6",
+            "label": "Antlr 3.4.1.9004",
+            "properties": {
+              "PackageId": "Antlr",
+              "PackageVersion": "3.4.1.9004",
+              "PackageNewVersion": null,
+              "PackageReplacements": "Replace with new package Antlr4=4.6.6"
+            }
+          }
+        },
+        {
+          "incidentId": "1b4080c0-cda3-4eaf-a7e1-e11cca030132",
+          "ruleId": "NuGet.0003",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.Mvc, 5.2.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.AspNet.Mvc, 5.2.3\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Microsoft.AspNet.Mvc, 5.2.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.AspNet.Mvc, 5.2.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.AspNet.Mvc 5.2.3",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.Mvc",
+              "PackageVersion": "5.2.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "bb8550af-3cf4-406d-994e-d64bb41e5df6",
+          "ruleId": "NuGet.0003",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.Razor, 3.2.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.AspNet.Razor, 3.2.3\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Microsoft.AspNet.Razor, 3.2.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.AspNet.Razor, 3.2.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.AspNet.Razor 3.2.3",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.Razor",
+              "PackageVersion": "3.2.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "e01ea839-4111-4db3-a049-ae93fe013d62",
+          "ruleId": "NuGet.0003",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.WebPages, 3.2.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.AspNet.WebPages, 3.2.3\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Microsoft.AspNet.WebPages, 3.2.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.AspNet.WebPages, 3.2.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.AspNet.WebPages 3.2.3",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.WebPages",
+              "PackageVersion": "3.2.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "b00efe3a-a8d8-46e8-a34b-7cec00c51c10",
+          "ruleId": "NuGet.0002",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Bcl.AsyncInterfaces, 1.0.0\n\nRecommendation:\n\nRemove Microsoft.Bcl.AsyncInterfaces, and replace with new package Microsoft.Bcl.AsyncInterfaces 10.0.1",
+              "protected": "Microsoft.Bcl.AsyncInterfaces, 1.0.0\n\nRecommendation:\n\nRemove Microsoft.Bcl.AsyncInterfaces, and replace with new package Microsoft.Bcl.AsyncInterfaces 10.0.1"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Microsoft.Bcl.AsyncInterfaces, 1.0.0\n\nRecommendation:\n\nRemove Microsoft.Bcl.AsyncInterfaces, and replace with new package Microsoft.Bcl.AsyncInterfaces 10.0.1",
+            "protectedSnippet": "Microsoft.Bcl.AsyncInterfaces, 1.0.0\n\nRecommendation:\n\nRemove Microsoft.Bcl.AsyncInterfaces, and replace with new package Microsoft.Bcl.AsyncInterfaces 10.0.1",
+            "label": "Microsoft.Bcl.AsyncInterfaces 1.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Bcl.AsyncInterfaces",
+              "PackageVersion": "1.0.0",
+              "PackageNewVersion": "10.0.1",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "c881ecbd-7203-44ea-9a4f-a04a4763bbac",
+          "ruleId": "NuGet.0003",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform, 1.0.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform, 1.0.0\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform, 1.0.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform, 1.0.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform 1.0.0",
+            "properties": {
+              "PackageId": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform",
+              "PackageVersion": "1.0.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "563083f0-0ae1-4c8a-9f89-e8c874b0b760",
+          "ruleId": "NuGet.0001",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Data.Edm, 5.6.4\n\nRecommendation:\n\nMicrosoft.Data.Edm, 5.8.5",
+              "protected": "Microsoft.Data.Edm, 5.6.4\n\nRecommendation:\n\nMicrosoft.Data.Edm, 5.8.5"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Microsoft.Data.Edm, 5.6.4\n\nRecommendation:\n\nMicrosoft.Data.Edm, 5.8.5",
+            "protectedSnippet": "Microsoft.Data.Edm, 5.6.4\n\nRecommendation:\n\nMicrosoft.Data.Edm, 5.8.5",
+            "label": "Microsoft.Data.Edm 5.6.4",
+            "properties": {
+              "PackageId": "Microsoft.Data.Edm",
+              "PackageVersion": "5.6.4",
+              "PackageNewVersion": "5.8.5",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "bbd77092-5848-42bd-ad05-159c36323174",
+          "ruleId": "NuGet.0001",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Data.OData, 5.6.4\n\nRecommendation:\n\nMicrosoft.Data.OData, 5.8.5",
+              "protected": "Microsoft.Data.OData, 5.6.4\n\nRecommendation:\n\nMicrosoft.Data.OData, 5.8.5"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Microsoft.Data.OData, 5.6.4\n\nRecommendation:\n\nMicrosoft.Data.OData, 5.8.5",
+            "protectedSnippet": "Microsoft.Data.OData, 5.6.4\n\nRecommendation:\n\nMicrosoft.Data.OData, 5.8.5",
+            "label": "Microsoft.Data.OData 5.6.4",
+            "properties": {
+              "PackageId": "Microsoft.Data.OData",
+              "PackageVersion": "5.6.4",
+              "PackageNewVersion": "5.8.5",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "0022fb03-0433-400c-b960-3307811e2009",
+          "ruleId": "NuGet.0001",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Data.Services.Client, 5.6.4\n\nRecommendation:\n\nMicrosoft.Data.Services.Client, 5.8.5",
+              "protected": "Microsoft.Data.Services.Client, 5.6.4\n\nRecommendation:\n\nMicrosoft.Data.Services.Client, 5.8.5"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Microsoft.Data.Services.Client, 5.6.4\n\nRecommendation:\n\nMicrosoft.Data.Services.Client, 5.8.5",
+            "protectedSnippet": "Microsoft.Data.Services.Client, 5.6.4\n\nRecommendation:\n\nMicrosoft.Data.Services.Client, 5.8.5",
+            "label": "Microsoft.Data.Services.Client 5.6.4",
+            "properties": {
+              "PackageId": "Microsoft.Data.Services.Client",
+              "PackageVersion": "5.6.4",
+              "PackageNewVersion": "5.8.5",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "c8b115a8-b328-4cbe-8f4c-0b8f01f41970",
+          "ruleId": "NuGet.0003",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Net.Compilers, 1.0.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.Net.Compilers, 1.0.0\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Microsoft.Net.Compilers, 1.0.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.Net.Compilers, 1.0.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.Net.Compilers 1.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Net.Compilers",
+              "PackageVersion": "1.0.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "392d2666-90a4-470e-b74e-eb9b050f2826",
+          "ruleId": "NuGet.0003",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Web.Infrastructure, 1.0.0.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.Web.Infrastructure, 1.0.0.0\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Microsoft.Web.Infrastructure, 1.0.0.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.Web.Infrastructure, 1.0.0.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.Web.Infrastructure 1.0.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Web.Infrastructure",
+              "PackageVersion": "1.0.0.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "86dae9a4-b028-4392-b18d-3adfd056e0c3",
+          "ruleId": "NuGet.0002",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Newtonsoft.Json, 6.0.8\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+              "protected": "Newtonsoft.Json, 6.0.8\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Newtonsoft.Json, 6.0.8\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+            "protectedSnippet": "Newtonsoft.Json, 6.0.8\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+            "label": "Newtonsoft.Json 6.0.8",
+            "properties": {
+              "PackageId": "Newtonsoft.Json",
+              "PackageVersion": "6.0.8",
+              "PackageNewVersion": "13.0.4",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "a2f16849-399b-4a0d-b118-2e6414217e04",
+          "ruleId": "NuGet.0003",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Buffers, 4.5.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Buffers, 4.5.1\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "System.Buffers, 4.5.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Buffers, 4.5.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Buffers 4.5.1",
+            "properties": {
+              "PackageId": "System.Buffers",
+              "PackageVersion": "4.5.1",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "27f99f5b-df99-4318-93a8-ea2585cda9f5",
+          "ruleId": "NuGet.0002",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Diagnostics.DiagnosticSource, 4.6.0\n\nRecommendation:\n\nRemove System.Diagnostics.DiagnosticSource, and replace with new package System.Diagnostics.DiagnosticSource 10.0.1",
+              "protected": "System.Diagnostics.DiagnosticSource, 4.6.0\n\nRecommendation:\n\nRemove System.Diagnostics.DiagnosticSource, and replace with new package System.Diagnostics.DiagnosticSource 10.0.1"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "System.Diagnostics.DiagnosticSource, 4.6.0\n\nRecommendation:\n\nRemove System.Diagnostics.DiagnosticSource, and replace with new package System.Diagnostics.DiagnosticSource 10.0.1",
+            "protectedSnippet": "System.Diagnostics.DiagnosticSource, 4.6.0\n\nRecommendation:\n\nRemove System.Diagnostics.DiagnosticSource, and replace with new package System.Diagnostics.DiagnosticSource 10.0.1",
+            "label": "System.Diagnostics.DiagnosticSource 4.6.0",
+            "properties": {
+              "PackageId": "System.Diagnostics.DiagnosticSource",
+              "PackageVersion": "4.6.0",
+              "PackageNewVersion": "10.0.1",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "e7f1564e-d0b6-48cd-b948-f5cd6bc1d46f",
+          "ruleId": "NuGet.0003",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Memory, 4.5.4\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Memory, 4.5.4\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "System.Memory, 4.5.4\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Memory, 4.5.4\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Memory 4.5.4",
+            "properties": {
+              "PackageId": "System.Memory",
+              "PackageVersion": "4.5.4",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "31cbb3cb-82c1-4aaa-8ac8-ea765156e5aa",
+          "ruleId": "NuGet.0002",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Memory.Data, 1.0.2\n\nRecommendation:\n\nRemove System.Memory.Data, and replace with new package System.Memory.Data 10.0.1",
+              "protected": "System.Memory.Data, 1.0.2\n\nRecommendation:\n\nRemove System.Memory.Data, and replace with new package System.Memory.Data 10.0.1"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "System.Memory.Data, 1.0.2\n\nRecommendation:\n\nRemove System.Memory.Data, and replace with new package System.Memory.Data 10.0.1",
+            "protectedSnippet": "System.Memory.Data, 1.0.2\n\nRecommendation:\n\nRemove System.Memory.Data, and replace with new package System.Memory.Data 10.0.1",
+            "label": "System.Memory.Data 1.0.2",
+            "properties": {
+              "PackageId": "System.Memory.Data",
+              "PackageVersion": "1.0.2",
+              "PackageNewVersion": "10.0.1",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "0c60aab0-ffe1-4543-abbd-0313b9a32ee2",
+          "ruleId": "NuGet.0003",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Numerics.Vectors, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Numerics.Vectors, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "System.Numerics.Vectors, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Numerics.Vectors, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Numerics.Vectors 4.5.0",
+            "properties": {
+              "PackageId": "System.Numerics.Vectors",
+              "PackageVersion": "4.5.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "3030a7b4-3983-4fc8-837f-0366bd85c875",
+          "ruleId": "NuGet.0002",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Runtime.CompilerServices.Unsafe, 4.6.0\n\nRecommendation:\n\nRemove System.Runtime.CompilerServices.Unsafe, and replace with new package System.Runtime.CompilerServices.Unsafe 6.1.2",
+              "protected": "System.Runtime.CompilerServices.Unsafe, 4.6.0\n\nRecommendation:\n\nRemove System.Runtime.CompilerServices.Unsafe, and replace with new package System.Runtime.CompilerServices.Unsafe 6.1.2"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "System.Runtime.CompilerServices.Unsafe, 4.6.0\n\nRecommendation:\n\nRemove System.Runtime.CompilerServices.Unsafe, and replace with new package System.Runtime.CompilerServices.Unsafe 6.1.2",
+            "protectedSnippet": "System.Runtime.CompilerServices.Unsafe, 4.6.0\n\nRecommendation:\n\nRemove System.Runtime.CompilerServices.Unsafe, and replace with new package System.Runtime.CompilerServices.Unsafe 6.1.2",
+            "label": "System.Runtime.CompilerServices.Unsafe 4.6.0",
+            "properties": {
+              "PackageId": "System.Runtime.CompilerServices.Unsafe",
+              "PackageVersion": "4.6.0",
+              "PackageNewVersion": "6.1.2",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "488c741b-4870-4570-ab9a-e6fbd5e1a908",
+          "ruleId": "NuGet.0001",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Spatial, 5.6.4\n\nRecommendation:\n\nSystem.Spatial, 5.8.5",
+              "protected": "System.Spatial, 5.6.4\n\nRecommendation:\n\nSystem.Spatial, 5.8.5"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "System.Spatial, 5.6.4\n\nRecommendation:\n\nSystem.Spatial, 5.8.5",
+            "protectedSnippet": "System.Spatial, 5.6.4\n\nRecommendation:\n\nSystem.Spatial, 5.8.5",
+            "label": "System.Spatial 5.6.4",
+            "properties": {
+              "PackageId": "System.Spatial",
+              "PackageVersion": "5.6.4",
+              "PackageNewVersion": "5.8.5",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "643cd8fb-1107-4609-8a41-224183d5c366",
+          "ruleId": "NuGet.0002",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Text.Encodings.Web, 4.7.2\n\nRecommendation:\n\nRemove System.Text.Encodings.Web, and replace with new package System.Text.Encodings.Web 10.0.1",
+              "protected": "System.Text.Encodings.Web, 4.7.2\n\nRecommendation:\n\nRemove System.Text.Encodings.Web, and replace with new package System.Text.Encodings.Web 10.0.1"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "System.Text.Encodings.Web, 4.7.2\n\nRecommendation:\n\nRemove System.Text.Encodings.Web, and replace with new package System.Text.Encodings.Web 10.0.1",
+            "protectedSnippet": "System.Text.Encodings.Web, 4.7.2\n\nRecommendation:\n\nRemove System.Text.Encodings.Web, and replace with new package System.Text.Encodings.Web 10.0.1",
+            "label": "System.Text.Encodings.Web 4.7.2",
+            "properties": {
+              "PackageId": "System.Text.Encodings.Web",
+              "PackageVersion": "4.7.2",
+              "PackageNewVersion": "10.0.1",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "8870a50b-a207-4a2f-ab27-023c2f936ee2",
+          "ruleId": "NuGet.0002",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Text.Json, 4.6.0\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.1",
+              "protected": "System.Text.Json, 4.6.0\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.1"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "System.Text.Json, 4.6.0\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.1",
+            "protectedSnippet": "System.Text.Json, 4.6.0\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.1",
+            "label": "System.Text.Json 4.6.0",
+            "properties": {
+              "PackageId": "System.Text.Json",
+              "PackageVersion": "4.6.0",
+              "PackageNewVersion": "10.0.1",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "84d65f88-9639-46d6-96db-21e19465ba06",
+          "ruleId": "NuGet.0003",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Threading.Tasks.Extensions, 4.5.2\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Threading.Tasks.Extensions, 4.5.2\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "System.Threading.Tasks.Extensions, 4.5.2\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Threading.Tasks.Extensions, 4.5.2\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Threading.Tasks.Extensions 4.5.2",
+            "properties": {
+              "PackageId": "System.Threading.Tasks.Extensions",
+              "PackageVersion": "4.5.2",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "e28deaff-f4f4-4896-b9bc-1f48dc9a8cc4",
+          "ruleId": "NuGet.0003",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.ValueTuple, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.ValueTuple, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "System.ValueTuple, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.ValueTuple, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.ValueTuple 4.5.0",
+            "properties": {
+              "PackageId": "System.ValueTuple",
+              "PackageVersion": "4.5.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "7c0e3216-6fec-4cc4-86d5-fb7c7407a669",
+          "ruleId": "NuGet.0004",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Azure.Storage.Blobs, 12.9.1\n\nRecommendation:\n\nAzure.Storage.Blobs, 12.26.0",
+              "protected": "Azure.Storage.Blobs, 12.9.1\n\nRecommendation:\n\nAzure.Storage.Blobs, 12.26.0"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Azure.Storage.Blobs, 12.9.1\n\nRecommendation:\n\nAzure.Storage.Blobs, 12.26.0",
+            "protectedSnippet": "Azure.Storage.Blobs, 12.9.1\n\nRecommendation:\n\nAzure.Storage.Blobs, 12.26.0",
+            "label": "Azure.Storage.Blobs 12.9.1",
+            "properties": {
+              "PackageId": "Azure.Storage.Blobs",
+              "PackageVersion": "12.9.1",
+              "PackageNewVersion": "12.26.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "f1d938e2-e5c8-48c5-b072-44d974de0cea",
+          "ruleId": "NuGet.0004",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "bootstrap, 3.0.0\n\nRecommendation:\n\nbootstrap, 5.3.8",
+              "protected": "bootstrap, 3.0.0\n\nRecommendation:\n\nbootstrap, 5.3.8"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "bootstrap, 3.0.0\n\nRecommendation:\n\nbootstrap, 5.3.8",
+            "protectedSnippet": "bootstrap, 3.0.0\n\nRecommendation:\n\nbootstrap, 5.3.8",
+            "label": "bootstrap 3.0.0",
+            "properties": {
+              "PackageId": "bootstrap",
+              "PackageVersion": "3.0.0",
+              "PackageNewVersion": "5.3.8",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "32b32079-de1f-403d-985d-f71f25b23b2b",
+          "ruleId": "NuGet.0004",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "jQuery, 1.10.2\n\nRecommendation:\n\njQuery, 3.7.1",
+              "protected": "jQuery, 1.10.2\n\nRecommendation:\n\njQuery, 3.7.1"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "jQuery, 1.10.2\n\nRecommendation:\n\njQuery, 3.7.1",
+            "protectedSnippet": "jQuery, 1.10.2\n\nRecommendation:\n\njQuery, 3.7.1",
+            "label": "jQuery 1.10.2",
+            "properties": {
+              "PackageId": "jQuery",
+              "PackageVersion": "1.10.2",
+              "PackageNewVersion": "3.7.1",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "fa0dcfb2-0097-4ae9-b043-f4f47c0bbaf6",
+          "ruleId": "NuGet.0004",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "jQuery.Validation, 1.11.1\n\nRecommendation:\n\njQuery.Validation, 1.21.0",
+              "protected": "jQuery.Validation, 1.11.1\n\nRecommendation:\n\njQuery.Validation, 1.21.0"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "jQuery.Validation, 1.11.1\n\nRecommendation:\n\njQuery.Validation, 1.21.0",
+            "protectedSnippet": "jQuery.Validation, 1.11.1\n\nRecommendation:\n\njQuery.Validation, 1.21.0",
+            "label": "jQuery.Validation 1.11.1",
+            "properties": {
+              "PackageId": "jQuery.Validation",
+              "PackageVersion": "1.11.1",
+              "PackageNewVersion": "1.21.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "56baa58a-aa39-4052-9d9a-c9d23a07476b",
+          "ruleId": "NuGet.0004",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Data.OData, 5.6.4\n\nRecommendation:\n\nMicrosoft.Data.OData, 5.8.5",
+              "protected": "Microsoft.Data.OData, 5.6.4\n\nRecommendation:\n\nMicrosoft.Data.OData, 5.8.5"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Microsoft.Data.OData, 5.6.4\n\nRecommendation:\n\nMicrosoft.Data.OData, 5.8.5",
+            "protectedSnippet": "Microsoft.Data.OData, 5.6.4\n\nRecommendation:\n\nMicrosoft.Data.OData, 5.8.5",
+            "label": "Microsoft.Data.OData 5.6.4",
+            "properties": {
+              "PackageId": "Microsoft.Data.OData",
+              "PackageVersion": "5.6.4",
+              "PackageNewVersion": "5.8.5",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "b33eb1d8-760c-4a74-b1ee-37b29fdd1896",
+          "ruleId": "NuGet.0005",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.jQuery.Unobtrusive.Validation, 3.2.3\n\nRecommendation:\n\nThis package has been deprecated as part of the .NET Package Deprecation effort. You can learn more about it from https://github.com/dotnet/announcements/issues/217\nRemove Microsoft.jQuery.Unobtrusive.Validation, and replace with new package Microsoft.jQuery.Unobtrusive.Validation, 4.0.0",
+              "protected": "Microsoft.jQuery.Unobtrusive.Validation, 3.2.3\n\nRecommendation:\n\nThis package has been deprecated as part of the .NET Package Deprecation effort. You can learn more about it from https://github.com/dotnet/announcements/issues/217\nRemove Microsoft.jQuery.Unobtrusive.Validation, and replace with new package Microsoft.jQuery.Unobtrusive.Validation, 4.0.0"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Microsoft.jQuery.Unobtrusive.Validation, 3.2.3\n\nRecommendation:\n\nThis package has been deprecated as part of the .NET Package Deprecation effort. You can learn more about it from https://github.com/dotnet/announcements/issues/217\nRemove Microsoft.jQuery.Unobtrusive.Validation, and replace with new package Microsoft.jQuery.Unobtrusive.Validation, 4.0.0",
+            "protectedSnippet": "Microsoft.jQuery.Unobtrusive.Validation, 3.2.3\n\nRecommendation:\n\nThis package has been deprecated as part of the .NET Package Deprecation effort. You can learn more about it from https://github.com/dotnet/announcements/issues/217\nRemove Microsoft.jQuery.Unobtrusive.Validation, and replace with new package Microsoft.jQuery.Unobtrusive.Validation, 4.0.0",
+            "label": "Microsoft.jQuery.Unobtrusive.Validation 3.2.3",
+            "properties": {
+              "PackageId": "Microsoft.jQuery.Unobtrusive.Validation",
+              "PackageVersion": "3.2.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "814c24df-b7f5-48ab-8cd4-5a7911188e3e",
+          "ruleId": "NuGet.0004",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Newtonsoft.Json, 6.0.8\n\nRecommendation:\n\nNewtonsoft.Json, 13.0.4",
+              "protected": "Newtonsoft.Json, 6.0.8\n\nRecommendation:\n\nNewtonsoft.Json, 13.0.4"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Newtonsoft.Json, 6.0.8\n\nRecommendation:\n\nNewtonsoft.Json, 13.0.4",
+            "protectedSnippet": "Newtonsoft.Json, 6.0.8\n\nRecommendation:\n\nNewtonsoft.Json, 13.0.4",
+            "label": "Newtonsoft.Json 6.0.8",
+            "properties": {
+              "PackageId": "Newtonsoft.Json",
+              "PackageVersion": "6.0.8",
+              "PackageNewVersion": "13.0.4",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "9f5e5a06-2e65-4086-b02c-fede97eb2cda",
+          "ruleId": "Project.0002",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net48\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net48\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+            "snippet": "Current target framework: net48\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net48\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net48",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        },
+        {
+          "incidentId": "62afa214-51cb-4ecb-8ddb-8cc011273736",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "HttpPost",
+              "protected": "M:System.Web.Mvc.HttpPostAttribute.#ctor"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "HttpPost",
+            "protectedSnippet": "M:System.Web.Mvc.HttpPostAttribute.#ctor",
+            "label": "M:System.Web.Mvc.HttpPostAttribute.#ctor",
+            "line": 152,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "cd3fc1a5-462f-4592-9039-41401ed75c74",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "HttpPost",
+              "protected": "T:System.Web.Mvc.HttpPostAttribute"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "HttpPost",
+            "protectedSnippet": "T:System.Web.Mvc.HttpPostAttribute",
+            "label": "T:System.Web.Mvc.HttpPostAttribute",
+            "line": 152,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "438cdc31-9b19-4339-8d85-5b04bdcb5fb5",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View(\u0022Error\u0022);",
+              "protected": "T:System.Web.Mvc.ViewResult"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "return View(\u0022Error\u0022);",
+            "protectedSnippet": "T:System.Web.Mvc.ViewResult",
+            "label": "T:System.Web.Mvc.ViewResult",
+            "line": 171,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "0957accf-9698-4a91-8db0-5d80662f4e64",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View(\u0022Error\u0022);",
+              "protected": "M:System.Web.Mvc.Controller.View(System.String)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "return View(\u0022Error\u0022);",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.View(System.String)",
+            "label": "M:System.Web.Mvc.Controller.View(System.String)",
+            "line": 171,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "163b82db-5287-48b0-9a95-f8be9eace336",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+              "protected": "T:System.Web.Mvc.ViewDataDictionary"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+            "protectedSnippet": "T:System.Web.Mvc.ViewDataDictionary",
+            "label": "T:System.Web.Mvc.ViewDataDictionary",
+            "line": 170,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "897edb7b-771d-43ff-af0f-9e73b064a798",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+              "protected": "P:System.Web.Mvc.ControllerBase.ViewData"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+            "protectedSnippet": "P:System.Web.Mvc.ControllerBase.ViewData",
+            "label": "P:System.Web.Mvc.ControllerBase.ViewData",
+            "line": 170,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "541a2668-c9ff-4c4a-979a-f86a31dbc4a7",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+              "protected": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+            "protectedSnippet": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)",
+            "label": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)",
+            "line": 170,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "3061eafd-adf0-4d83-921d-95a04c4c5489",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022message\u0022] = ex.Message;",
+              "protected": "T:System.Web.Mvc.ViewDataDictionary"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022message\u0022] = ex.Message;",
+            "protectedSnippet": "T:System.Web.Mvc.ViewDataDictionary",
+            "label": "T:System.Web.Mvc.ViewDataDictionary",
+            "line": 169,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "898a55d6-bef6-4243-981e-4e2dfde6b4bd",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022message\u0022] = ex.Message;",
+              "protected": "P:System.Web.Mvc.ControllerBase.ViewData"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022message\u0022] = ex.Message;",
+            "protectedSnippet": "P:System.Web.Mvc.ControllerBase.ViewData",
+            "label": "P:System.Web.Mvc.ControllerBase.ViewData",
+            "line": 169,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "7016d26e-0104-47ca-adaf-9c4e153632fc",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022message\u0022] = ex.Message;",
+              "protected": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022message\u0022] = ex.Message;",
+            "protectedSnippet": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)",
+            "label": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)",
+            "line": 169,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "05318944-418f-4585-9218-900af9095e2c",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return RedirectToAction(\u0022Index\u0022);",
+              "protected": "T:System.Web.Mvc.RedirectToRouteResult"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "return RedirectToAction(\u0022Index\u0022);",
+            "protectedSnippet": "T:System.Web.Mvc.RedirectToRouteResult",
+            "label": "T:System.Web.Mvc.RedirectToRouteResult",
+            "line": 165,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "4a0f513d-fa3a-45e8-bf2c-3eea9a3138f2",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return RedirectToAction(\u0022Index\u0022);",
+              "protected": "M:System.Web.Mvc.Controller.RedirectToAction(System.String)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "return RedirectToAction(\u0022Index\u0022);",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.RedirectToAction(System.String)",
+            "label": "M:System.Web.Mvc.Controller.RedirectToAction(System.String)",
+            "line": 165,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "7ea216df-1637-4b8e-96df-8825f803335e",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "HttpPost",
+              "protected": "M:System.Web.Mvc.HttpPostAttribute.#ctor"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "HttpPost",
+            "protectedSnippet": "M:System.Web.Mvc.HttpPostAttribute.#ctor",
+            "label": "M:System.Web.Mvc.HttpPostAttribute.#ctor",
+            "line": 126,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "1ba54052-1c7f-4b30-aae3-3b4eed8b8a27",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "HttpPost",
+              "protected": "T:System.Web.Mvc.HttpPostAttribute"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "HttpPost",
+            "protectedSnippet": "T:System.Web.Mvc.HttpPostAttribute",
+            "label": "T:System.Web.Mvc.HttpPostAttribute",
+            "line": 126,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "5acb1fce-ca57-4dcd-8693-c62016feaca8",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View(\u0022Error\u0022);",
+              "protected": "T:System.Web.Mvc.ViewResult"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "return View(\u0022Error\u0022);",
+            "protectedSnippet": "T:System.Web.Mvc.ViewResult",
+            "label": "T:System.Web.Mvc.ViewResult",
+            "line": 143,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "4865cca6-708b-4114-8176-9368f6f614a4",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View(\u0022Error\u0022);",
+              "protected": "M:System.Web.Mvc.Controller.View(System.String)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "return View(\u0022Error\u0022);",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.View(System.String)",
+            "label": "M:System.Web.Mvc.Controller.View(System.String)",
+            "line": 143,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "f07a0f82-b138-4af1-b1af-7d169a6315d1",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+              "protected": "T:System.Web.Mvc.ViewDataDictionary"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+            "protectedSnippet": "T:System.Web.Mvc.ViewDataDictionary",
+            "label": "T:System.Web.Mvc.ViewDataDictionary",
+            "line": 142,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "83905a78-32d7-4940-a198-d2e4af794b89",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+              "protected": "P:System.Web.Mvc.ControllerBase.ViewData"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+            "protectedSnippet": "P:System.Web.Mvc.ControllerBase.ViewData",
+            "label": "P:System.Web.Mvc.ControllerBase.ViewData",
+            "line": 142,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "74b95d7a-8e15-484c-a64a-467062d4d8ae",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+              "protected": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+            "protectedSnippet": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)",
+            "label": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)",
+            "line": 142,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "1fa3046c-0e81-41b2-badc-54aa28d9a89e",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022message\u0022] = ex.Message;",
+              "protected": "T:System.Web.Mvc.ViewDataDictionary"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022message\u0022] = ex.Message;",
+            "protectedSnippet": "T:System.Web.Mvc.ViewDataDictionary",
+            "label": "T:System.Web.Mvc.ViewDataDictionary",
+            "line": 141,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "801be2eb-9407-47d1-b6ea-a7b9d40c8686",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022message\u0022] = ex.Message;",
+              "protected": "P:System.Web.Mvc.ControllerBase.ViewData"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022message\u0022] = ex.Message;",
+            "protectedSnippet": "P:System.Web.Mvc.ControllerBase.ViewData",
+            "label": "P:System.Web.Mvc.ControllerBase.ViewData",
+            "line": 141,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "e020adfb-c58b-4054-a9d0-e343ed471838",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022message\u0022] = ex.Message;",
+              "protected": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022message\u0022] = ex.Message;",
+            "protectedSnippet": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)",
+            "label": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)",
+            "line": 141,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "9368079c-3efe-457f-9562-49a036a683db",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return RedirectToAction(\u0022Index\u0022);",
+              "protected": "T:System.Web.Mvc.RedirectToRouteResult"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "return RedirectToAction(\u0022Index\u0022);",
+            "protectedSnippet": "T:System.Web.Mvc.RedirectToRouteResult",
+            "label": "T:System.Web.Mvc.RedirectToRouteResult",
+            "line": 137,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "5d56921b-4dab-4984-90b4-643ecc358648",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return RedirectToAction(\u0022Index\u0022);",
+              "protected": "M:System.Web.Mvc.Controller.RedirectToAction(System.String)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "return RedirectToAction(\u0022Index\u0022);",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.RedirectToAction(System.String)",
+            "label": "M:System.Web.Mvc.Controller.RedirectToAction(System.String)",
+            "line": 137,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "f4c3153e-4664-4393-b915-d06bf33392f0",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Uri uri = new Uri(name);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "Uri uri = new Uri(name);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 131,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "0518d2af-3489-4c15-bfd7-bb6089386045",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Uri uri = new Uri(name);",
+              "protected": "M:System.Uri.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "Uri uri = new Uri(name);",
+            "protectedSnippet": "M:System.Uri.#ctor(System.String)",
+            "label": "M:System.Uri.#ctor(System.String)",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 131,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "587ece80-bbef-40a4-8f5f-f3a421f816ad",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "HttpPost",
+              "protected": "M:System.Web.Mvc.HttpPostAttribute.#ctor"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "HttpPost",
+            "protectedSnippet": "M:System.Web.Mvc.HttpPostAttribute.#ctor",
+            "label": "M:System.Web.Mvc.HttpPostAttribute.#ctor",
+            "line": 95,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "487207d6-fdff-408a-b5b6-01ccfa1440f3",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "HttpPost",
+              "protected": "T:System.Web.Mvc.HttpPostAttribute"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "HttpPost",
+            "protectedSnippet": "T:System.Web.Mvc.HttpPostAttribute",
+            "label": "T:System.Web.Mvc.HttpPostAttribute",
+            "line": 95,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "8c148b26-299a-45a0-b84e-23988a499f58",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View(\u0022Error\u0022);",
+              "protected": "T:System.Web.Mvc.ViewResult"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "return View(\u0022Error\u0022);",
+            "protectedSnippet": "T:System.Web.Mvc.ViewResult",
+            "label": "T:System.Web.Mvc.ViewResult",
+            "line": 117,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "2725bfb7-c453-42c0-9cd4-ccce2e2ba24a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View(\u0022Error\u0022);",
+              "protected": "M:System.Web.Mvc.Controller.View(System.String)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "return View(\u0022Error\u0022);",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.View(System.String)",
+            "label": "M:System.Web.Mvc.Controller.View(System.String)",
+            "line": 117,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "0d1b935b-a203-41be-a9b3-93a6e6e14982",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+              "protected": "T:System.Web.Mvc.ViewDataDictionary"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+            "protectedSnippet": "T:System.Web.Mvc.ViewDataDictionary",
+            "label": "T:System.Web.Mvc.ViewDataDictionary",
+            "line": 116,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "21cabe69-ecf7-4aff-adae-e07185abe8a6",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+              "protected": "P:System.Web.Mvc.ControllerBase.ViewData"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+            "protectedSnippet": "P:System.Web.Mvc.ControllerBase.ViewData",
+            "label": "P:System.Web.Mvc.ControllerBase.ViewData",
+            "line": 116,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "c7ac3d4d-e371-47df-81bd-6ad28d570c41",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+              "protected": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+            "protectedSnippet": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)",
+            "label": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)",
+            "line": 116,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "1b20d22e-df26-4445-9d10-9034ac3831d1",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022message\u0022] = ex.Message;",
+              "protected": "T:System.Web.Mvc.ViewDataDictionary"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022message\u0022] = ex.Message;",
+            "protectedSnippet": "T:System.Web.Mvc.ViewDataDictionary",
+            "label": "T:System.Web.Mvc.ViewDataDictionary",
+            "line": 115,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "841cbe56-c420-4f53-9a80-8fa492650fbb",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022message\u0022] = ex.Message;",
+              "protected": "P:System.Web.Mvc.ControllerBase.ViewData"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022message\u0022] = ex.Message;",
+            "protectedSnippet": "P:System.Web.Mvc.ControllerBase.ViewData",
+            "label": "P:System.Web.Mvc.ControllerBase.ViewData",
+            "line": 115,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "d6a5e4fa-7f75-487a-b03e-0ada019e8cfc",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022message\u0022] = ex.Message;",
+              "protected": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022message\u0022] = ex.Message;",
+            "protectedSnippet": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)",
+            "label": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)",
+            "line": 115,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "d482e994-b7b0-4be3-814d-79da24958067",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return RedirectToAction(\u0022Index\u0022);",
+              "protected": "T:System.Web.Mvc.RedirectToRouteResult"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "return RedirectToAction(\u0022Index\u0022);",
+            "protectedSnippet": "T:System.Web.Mvc.RedirectToRouteResult",
+            "label": "T:System.Web.Mvc.RedirectToRouteResult",
+            "line": 111,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "119c047c-f52f-4800-a6ad-71477fa1f9b7",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return RedirectToAction(\u0022Index\u0022);",
+              "protected": "M:System.Web.Mvc.Controller.RedirectToAction(System.String)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "return RedirectToAction(\u0022Index\u0022);",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.RedirectToAction(System.String)",
+            "label": "M:System.Web.Mvc.Controller.RedirectToAction(System.String)",
+            "line": 111,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "c103f3aa-5dd3-490f-af7a-29979966c870",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "HttpFileCollectionBase files = Request.Files;",
+              "protected": "P:System.Web.Mvc.Controller.Request"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "HttpFileCollectionBase files = Request.Files;",
+            "protectedSnippet": "P:System.Web.Mvc.Controller.Request",
+            "label": "P:System.Web.Mvc.Controller.Request",
+            "line": 100,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "a1e37af8-8666-4b74-aa3f-7cd8d1cb9f3d",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View(\u0022Error\u0022);",
+              "protected": "T:System.Web.Mvc.ViewResult"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "return View(\u0022Error\u0022);",
+            "protectedSnippet": "T:System.Web.Mvc.ViewResult",
+            "label": "T:System.Web.Mvc.ViewResult",
+            "line": 86,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "bbacea74-20f4-478b-a47e-d72c2e5bf3b4",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View(\u0022Error\u0022);",
+              "protected": "M:System.Web.Mvc.Controller.View(System.String)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "return View(\u0022Error\u0022);",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.View(System.String)",
+            "label": "M:System.Web.Mvc.Controller.View(System.String)",
+            "line": 86,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "920ffc12-3f99-498b-919f-ec46593fde32",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+              "protected": "T:System.Web.Mvc.ViewDataDictionary"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+            "protectedSnippet": "T:System.Web.Mvc.ViewDataDictionary",
+            "label": "T:System.Web.Mvc.ViewDataDictionary",
+            "line": 85,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "0214c575-9c1c-499e-9a87-c78e06e5fd83",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+              "protected": "P:System.Web.Mvc.ControllerBase.ViewData"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+            "protectedSnippet": "P:System.Web.Mvc.ControllerBase.ViewData",
+            "label": "P:System.Web.Mvc.ControllerBase.ViewData",
+            "line": 85,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "e0876b7c-66d7-4202-8834-5909d9e9b859",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+              "protected": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022trace\u0022] = ex.StackTrace;",
+            "protectedSnippet": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)",
+            "label": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)",
+            "line": 85,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "67868862-2717-4c7b-bdef-8c53615598ad",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022message\u0022] = ex.Message;",
+              "protected": "T:System.Web.Mvc.ViewDataDictionary"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022message\u0022] = ex.Message;",
+            "protectedSnippet": "T:System.Web.Mvc.ViewDataDictionary",
+            "label": "T:System.Web.Mvc.ViewDataDictionary",
+            "line": 84,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "98845ae1-65c8-4d9e-b296-031dfd194110",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022message\u0022] = ex.Message;",
+              "protected": "P:System.Web.Mvc.ControllerBase.ViewData"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022message\u0022] = ex.Message;",
+            "protectedSnippet": "P:System.Web.Mvc.ControllerBase.ViewData",
+            "label": "P:System.Web.Mvc.ControllerBase.ViewData",
+            "line": 84,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "2cf3422e-9a29-4e4d-a6fb-88c2ecbdbdfd",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ViewData[\u0022message\u0022] = ex.Message;",
+              "protected": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "ViewData[\u0022message\u0022] = ex.Message;",
+            "protectedSnippet": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)",
+            "label": "P:System.Web.Mvc.ViewDataDictionary.Item(System.String)",
+            "line": 84,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "95eb0789-970d-4873-bad1-d87aeef91037",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View(allBlobs);",
+              "protected": "T:System.Web.Mvc.ViewResult"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "return View(allBlobs);",
+            "protectedSnippet": "T:System.Web.Mvc.ViewResult",
+            "label": "T:System.Web.Mvc.ViewResult",
+            "line": 80,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "ce7d99bf-b8b7-45ba-860b-4bc88c6b18a9",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return View(allBlobs);",
+              "protected": "M:System.Web.Mvc.Controller.View(System.Object)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "return View(allBlobs);",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.View(System.Object)",
+            "label": "M:System.Web.Mvc.Controller.View(System.Object)",
+            "line": 80,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "8d39328a-6627-47e5-be8e-226620443f65",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "allBlobs.Add(blobContainer.GetBlobClient(blob.Name).Uri);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "allBlobs.Add(blobContainer.GetBlobClient(blob.Name).Uri);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 77,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "41e85d4d-8ea1-40dd-967b-913d449ca5cb",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "BlobServiceClient blobServiceClient = new BlobServiceClient(ConfigurationManager.AppSettings[\u0022StorageConnectionString\u0022].ToString());",
+              "protected": "T:System.Configuration.ConfigurationManager"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "BlobServiceClient blobServiceClient = new BlobServiceClient(ConfigurationManager.AppSettings[\u0022StorageConnectionString\u0022].ToString());",
+            "protectedSnippet": "T:System.Configuration.ConfigurationManager",
+            "label": "T:System.Configuration.ConfigurationManager",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 62,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "15dc344a-8514-4e56-90a7-919c435d3066",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "BlobServiceClient blobServiceClient = new BlobServiceClient(ConfigurationManager.AppSettings[\u0022StorageConnectionString\u0022].ToString());",
+              "protected": "P:System.Configuration.ConfigurationManager.AppSettings"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "BlobServiceClient blobServiceClient = new BlobServiceClient(ConfigurationManager.AppSettings[\u0022StorageConnectionString\u0022].ToString());",
+            "protectedSnippet": "P:System.Configuration.ConfigurationManager.AppSettings",
+            "label": "P:System.Configuration.ConfigurationManager.AppSettings",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 62,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "27a6ab6f-ed16-467a-8b3e-cb71ef22c4be",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Controller",
+              "protected": "M:System.Web.Mvc.Controller.#ctor"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "Controller",
+            "protectedSnippet": "M:System.Web.Mvc.Controller.#ctor",
+            "label": "M:System.Web.Mvc.Controller.#ctor",
+            "line": 43,
+            "column": 34
+          }
+        },
+        {
+          "incidentId": "1a32158d-3266-46c4-a8a0-123eb03cf2a6",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Controller",
+              "protected": "T:System.Web.Mvc.Controller"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Controllers\\HomeController.cs",
+            "snippet": "Controller",
+            "protectedSnippet": "T:System.Web.Mvc.Controller",
+            "label": "T:System.Web.Mvc.Controller",
+            "line": 43,
+            "column": 34
+          }
+        },
+        {
+          "incidentId": "ec1e19f5-26b8-4b6e-9496-8a1730f9f2b9",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public static void RegisterGlobalFilters(GlobalFilterCollection filters)",
+              "protected": "T:System.Web.Mvc.GlobalFilterCollection"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\App_Start\\FilterConfig.cs",
+            "snippet": "public static void RegisterGlobalFilters(GlobalFilterCollection filters)",
+            "protectedSnippet": "T:System.Web.Mvc.GlobalFilterCollection",
+            "label": "T:System.Web.Mvc.GlobalFilterCollection",
+            "line": 7,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "c557358b-9ca7-4377-b5aa-e2c17c928b8b",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "filters.Add(new HandleErrorAttribute());",
+              "protected": "T:System.Web.Mvc.HandleErrorAttribute"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\App_Start\\FilterConfig.cs",
+            "snippet": "filters.Add(new HandleErrorAttribute());",
+            "protectedSnippet": "T:System.Web.Mvc.HandleErrorAttribute",
+            "label": "T:System.Web.Mvc.HandleErrorAttribute",
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "ebbb964f-b34c-4a72-a2bc-1178a32ae2b2",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "filters.Add(new HandleErrorAttribute());",
+              "protected": "M:System.Web.Mvc.HandleErrorAttribute.#ctor"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\App_Start\\FilterConfig.cs",
+            "snippet": "filters.Add(new HandleErrorAttribute());",
+            "protectedSnippet": "M:System.Web.Mvc.HandleErrorAttribute.#ctor",
+            "label": "M:System.Web.Mvc.HandleErrorAttribute.#ctor",
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "e3cae1a7-6b49-4de9-9c8e-b7081ebdf69f",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "filters.Add(new HandleErrorAttribute());",
+              "protected": "M:System.Web.Mvc.GlobalFilterCollection.Add(System.Object)"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\App_Start\\FilterConfig.cs",
+            "snippet": "filters.Add(new HandleErrorAttribute());",
+            "protectedSnippet": "M:System.Web.Mvc.GlobalFilterCollection.Add(System.Object)",
+            "label": "M:System.Web.Mvc.GlobalFilterCollection.Add(System.Object)",
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "89fb3da6-a2c4-4646-9a93-4e3bbc671c8e",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "T:System.Web.Mvc.UrlParameter"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "T:System.Web.Mvc.UrlParameter",
+            "label": "T:System.Web.Mvc.UrlParameter",
+            "line": 15,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "fa5ccf52-d88f-4e4b-97a4-0426287d171e",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "T:System.Web.Mvc.UrlParameter"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "T:System.Web.Mvc.UrlParameter",
+            "label": "T:System.Web.Mvc.UrlParameter",
+            "line": 15,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "a2390501-30a6-4026-896b-89254441f920",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "F:System.Web.Mvc.UrlParameter.Optional"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "F:System.Web.Mvc.UrlParameter.Optional",
+            "label": "F:System.Web.Mvc.UrlParameter.Optional",
+            "line": 15,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "12579964-d60e-4dd2-9c28-367e356b7df5",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+              "protected": "T:System.Web.Mvc.UrlParameter"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\App_Start\\RouteConfig.cs",
+            "snippet": "routes.MapRoute(\r\n                name: \u0022Default\u0022,\r\n                url: \u0022{controller}/{action}/{id}\u0022,\r\n                defaults: new { controller = \u0022Home\u0022, action = \u0022Index\u0022, id = UrlParameter.Optional }\r\n            );",
+            "protectedSnippet": "T:System.Web.Mvc.UrlParameter",
+            "label": "T:System.Web.Mvc.UrlParameter",
+            "line": 15,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "1240b317-753e-4644-ae0f-17045e654ebe",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+              "protected": "T:System.Web.Mvc.GlobalFilters"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Global.asax.cs",
+            "snippet": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+            "protectedSnippet": "T:System.Web.Mvc.GlobalFilters",
+            "label": "T:System.Web.Mvc.GlobalFilters",
+            "line": 15,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "47329c49-8a8d-485d-b230-e4ebd0ecafac",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+              "protected": "T:System.Web.Mvc.GlobalFilterCollection"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Global.asax.cs",
+            "snippet": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+            "protectedSnippet": "T:System.Web.Mvc.GlobalFilterCollection",
+            "label": "T:System.Web.Mvc.GlobalFilterCollection",
+            "line": 15,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "4c74c221-1d70-4529-900b-2a0c0b5f6126",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+              "protected": "P:System.Web.Mvc.GlobalFilters.Filters"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Global.asax.cs",
+            "snippet": "FilterConfig.RegisterGlobalFilters(GlobalFilters.Filters);",
+            "protectedSnippet": "P:System.Web.Mvc.GlobalFilters.Filters",
+            "label": "P:System.Web.Mvc.GlobalFilters.Filters",
+            "line": 15,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "a5c0491e-c73a-41cf-a965-bd559bfe69b0",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "AreaRegistration.RegisterAllAreas();",
+              "protected": "T:System.Web.Mvc.AreaRegistration"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Global.asax.cs",
+            "snippet": "AreaRegistration.RegisterAllAreas();",
+            "protectedSnippet": "T:System.Web.Mvc.AreaRegistration",
+            "label": "T:System.Web.Mvc.AreaRegistration",
+            "line": 14,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "0b694467-cef1-4b2c-92ef-5f537c6ac86d",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "WebApp-Storage-DotNet\\WebApp-Storage-DotNet.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "AreaRegistration.RegisterAllAreas();",
+              "protected": "M:System.Web.Mvc.AreaRegistration.RegisterAllAreas"
+            },
+            "kind": "File",
+            "path": "WebApp-Storage-DotNet\\Global.asax.cs",
+            "snippet": "AreaRegistration.RegisterAllAreas();",
+            "protectedSnippet": "M:System.Web.Mvc.AreaRegistration.RegisterAllAreas",
+            "label": "M:System.Web.Mvc.AreaRegistration.RegisterAllAreas",
+            "line": 14,
+            "column": 12
+          }
+        }
+      ],
+      "features": [
+        {
+          "featureId": "LegacyConfiguration",
+          "incidents": [
+            "15dc344a-8514-4e56-90a7-919c435d3066",
+            "41e85d4d-8ea1-40dd-967b-913d449ca5cb"
+          ]
+        },
+        {
+          "featureId": "SystemWeb",
+          "incidents": [
+            "0b694467-cef1-4b2c-92ef-5f537c6ac86d",
+            "a5c0491e-c73a-41cf-a965-bd559bfe69b0",
+            "4c74c221-1d70-4529-900b-2a0c0b5f6126",
+            "47329c49-8a8d-485d-b230-e4ebd0ecafac",
+            "1240b317-753e-4644-ae0f-17045e654ebe",
+            "12579964-d60e-4dd2-9c28-367e356b7df5",
+            "a2390501-30a6-4026-896b-89254441f920",
+            "fa5ccf52-d88f-4e4b-97a4-0426287d171e",
+            "89fb3da6-a2c4-4646-9a93-4e3bbc671c8e",
+            "e3cae1a7-6b49-4de9-9c8e-b7081ebdf69f",
+            "ebbb964f-b34c-4a72-a2bc-1178a32ae2b2",
+            "c557358b-9ca7-4377-b5aa-e2c17c928b8b",
+            "ec1e19f5-26b8-4b6e-9496-8a1730f9f2b9",
+            "1a32158d-3266-46c4-a8a0-123eb03cf2a6",
+            "27a6ab6f-ed16-467a-8b3e-cb71ef22c4be",
+            "ce7d99bf-b8b7-45ba-860b-4bc88c6b18a9",
+            "95eb0789-970d-4873-bad1-d87aeef91037",
+            "2cf3422e-9a29-4e4d-a6fb-88c2ecbdbdfd",
+            "98845ae1-65c8-4d9e-b296-031dfd194110",
+            "67868862-2717-4c7b-bdef-8c53615598ad",
+            "e0876b7c-66d7-4202-8834-5909d9e9b859",
+            "0214c575-9c1c-499e-9a87-c78e06e5fd83",
+            "920ffc12-3f99-498b-919f-ec46593fde32",
+            "bbacea74-20f4-478b-a47e-d72c2e5bf3b4",
+            "a1e37af8-8666-4b74-aa3f-7cd8d1cb9f3d",
+            "c103f3aa-5dd3-490f-af7a-29979966c870",
+            "119c047c-f52f-4800-a6ad-71477fa1f9b7",
+            "d482e994-b7b0-4be3-814d-79da24958067",
+            "d6a5e4fa-7f75-487a-b03e-0ada019e8cfc",
+            "841cbe56-c420-4f53-9a80-8fa492650fbb",
+            "1b20d22e-df26-4445-9d10-9034ac3831d1",
+            "c7ac3d4d-e371-47df-81bd-6ad28d570c41",
+            "21cabe69-ecf7-4aff-adae-e07185abe8a6",
+            "0d1b935b-a203-41be-a9b3-93a6e6e14982",
+            "2725bfb7-c453-42c0-9cd4-ccce2e2ba24a",
+            "8c148b26-299a-45a0-b84e-23988a499f58",
+            "487207d6-fdff-408a-b5b6-01ccfa1440f3",
+            "587ece80-bbef-40a4-8f5f-f3a421f816ad",
+            "5d56921b-4dab-4984-90b4-643ecc358648",
+            "9368079c-3efe-457f-9562-49a036a683db",
+            "e020adfb-c58b-4054-a9d0-e343ed471838",
+            "801be2eb-9407-47d1-b6ea-a7b9d40c8686",
+            "1fa3046c-0e81-41b2-badc-54aa28d9a89e",
+            "74b95d7a-8e15-484c-a64a-467062d4d8ae",
+            "83905a78-32d7-4940-a198-d2e4af794b89",
+            "f07a0f82-b138-4af1-b1af-7d169a6315d1",
+            "4865cca6-708b-4114-8176-9368f6f614a4",
+            "5acb1fce-ca57-4dcd-8693-c62016feaca8",
+            "1ba54052-1c7f-4b30-aae3-3b4eed8b8a27",
+            "7ea216df-1637-4b8e-96df-8825f803335e",
+            "4a0f513d-fa3a-45e8-bf2c-3eea9a3138f2",
+            "05318944-418f-4585-9218-900af9095e2c",
+            "7016d26e-0104-47ca-adaf-9c4e153632fc",
+            "898a55d6-bef6-4243-981e-4e2dfde6b4bd",
+            "3061eafd-adf0-4d83-921d-95a04c4c5489",
+            "541a2668-c9ff-4c4a-979a-f86a31dbc4a7",
+            "897edb7b-771d-43ff-af0f-9e73b064a798",
+            "163b82db-5287-48b0-9a95-f8be9eace336",
+            "0957accf-9698-4a91-8db0-5d80662f4e64",
+            "438cdc31-9b19-4339-8d85-5b04bdcb5fb5",
+            "cd3fc1a5-462f-4592-9039-41401ed75c74",
+            "62afa214-51cb-4ecb-8ddb-8cc011273736"
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "NuGet.0002": {
+      "id": "NuGet.0002",
+      "isFeature": false,
+      "description": "NuGet package upgrade is recommended for selected target framework.\n\nStandard .NET packages are recommended to have versions matching version of .NET that project targets.\n\nSome other packages also are known to work better for selected target frameworks.",
+      "label": "NuGet package upgrade is recommended",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262530",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0003": {
+      "id": "NuGet.0003",
+      "isFeature": false,
+      "description": "NuGet package functionality is included with framework reference.\n\nPackage needs to be removed.",
+      "label": "NuGet package functionality is included with framework reference",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262609",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0001": {
+      "id": "NuGet.0001",
+      "isFeature": false,
+      "description": "NuGet package is incompatible with selected target framework.\n\nPackage needs to be upgraded to a version supporting selected project target framework. If there no new package versions supporting new target framework, different package needs to be used and all code needs to be upgraded to new API.",
+      "label": "NuGet package is incompatible",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262529",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0004": {
+      "id": "NuGet.0004",
+      "isFeature": false,
+      "description": "NuGet package contains security vulnerabilities.\n\nPackage needs to be upgraded to a newer version that addresses known security vulnerabilities.",
+      "label": "NuGet package contains security vulnerability",
+      "severity": "Optional",
+      "effort": 1
+    },
+    "NuGet.0005": {
+      "id": "NuGet.0005",
+      "isFeature": false,
+      "description": "NuGet package is deprecated.\n\nGo to its documentation and if there is a guidance for replacement of functionality provided by this package.",
+      "label": "NuGet package is deprecated",
+      "severity": "Optional",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262531",
+          "isCustom": false
+        }
+      ]
+    },
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "Project\u0027s target framework(s) needs to be changed to the new target framework that you selected for this upgrade.\n\nDuring upgrade target framework will be adjusted to corresponding platform when applicable. In some cases project would result in multiple target frameworks after the upgrade if it was using features that now have their own platforms in modern .NET frameworks (windows, iOS, Android etc).",
+      "label": "Project\u0027s target framework(s) needs to be changed",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0001": {
+      "id": "Api.0001",
+      "isFeature": false,
+      "description": "API is binary incompatible for selected .NET version: affects existing binaries, often requiring recompilation, because the API has changed in a way that prevents older binaries from loading or executing.",
+      "label": "Binary incompatible for selected .NET version",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0003": {
+      "id": "Api.0003",
+      "isFeature": false,
+      "description": "API has a behavioral change in selected .NET version: code and binaries may behave differently at runtime without needing recompilation, but the new behavior might be undesirable and require updates.",
+      "label": "Behavioral change in selected .NET version",
+      "severity": "Potential",
+      "effort": 1
+    },
+    "Api.0002": {
+      "id": "Api.0002",
+      "isFeature": false,
+      "description": "API is source incompatible for selected .NET version: requires code changes to compile successfully when targeting a new version, such as removing obsolete APIs or changing method signatures.",
+      "label": "Source incompatible for selected .NET version",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "LegacyConfiguration": {
+      "id": "LegacyConfiguration",
+      "isFeature": false,
+      "description": "Legacy XML-based configuration system (app.config/web.config) that has been replaced by a more flexible configuration model in .NET Core. The old system was rigid and XML-based. Migrate to Microsoft.Extensions.Configuration with JSON/environment variables; use System.Configuration.ConfigurationManager NuGet package as interim bridge if needed.",
+      "label": "Legacy Configuration System",
+      "severity": "Mandatory",
+      "effort": 2,
+      "links": [
+        {
+          "title": "Configuration in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2341702",
+          "isCustom": false
+        }
+      ]
+    },
+    "SystemWeb": {
+      "id": "SystemWeb",
+      "isFeature": false,
+      "description": "Legacy ASP.NET Framework APIs for web applications (System.Web.*) that don\u0027t exist in ASP.NET Core due to architectural differences. ASP.NET Core represents a complete redesign of the web framework. Migrate to ASP.NET Core equivalents or consider System.Web.Adapters package for compatibility.",
+      "label": "ASP.NET Framework (System.Web)",
+      "severity": "Mandatory",
+      "effort": 4,
+      "links": [
+        {
+          "title": "Migrate from ASP.NET to ASP.NET Core",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2341905",
+          "isCustom": false
+        }
+      ]
+    }
+  }
+}

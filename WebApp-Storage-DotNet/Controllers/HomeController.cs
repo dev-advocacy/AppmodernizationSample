@@ -15,11 +15,10 @@ namespace WebApp_Storage_DotNet.Controllers
 {
     using System;
     using System.Collections.Generic;
-    using System.Configuration;
     using System.IO;
     using System.Threading.Tasks;
-    using System.Web;
-    using System.Web.Mvc;
+    using Microsoft.AspNetCore.Mvc;
+    using Microsoft.Extensions.Configuration;
     using Azure.Storage.Blobs;
     using Azure.Storage.Blobs.Models;
 
@@ -45,6 +44,12 @@ namespace WebApp_Storage_DotNet.Controllers
     {
         const string blobContainerName = "webappstoragedotnet-imagecontainer";
         static BlobContainerClient blobContainer;
+        private readonly IConfiguration _configuration;
+
+        public HomeController(IConfiguration configuration)
+        {
+            _configuration = configuration;
+        }
 
         /// <summary> 
         /// Task<ActionResult> Index() 
@@ -54,13 +59,13 @@ namespace WebApp_Storage_DotNet.Controllers
         /// - Create a Storage Container: https://azure.microsoft.com/en-us/documentation/articles/storage-dotnet-how-to-use-blobs/#create-a-container
         /// - List all Blobs in a Storage Container: https://azure.microsoft.com/en-us/documentation/articles/storage-dotnet-how-to-use-blobs/#list-the-blobs-in-a-container
         /// </summary> 
-        public async Task<ActionResult> Index()
+        public async Task<IActionResult> Index()
         {
             try
             {
                 // Retrieve storage account information from connection string
                 // How to create a storage connection string - http://msdn.microsoft.com/en-us/library/azure/ee758697.aspx
-                BlobServiceClient blobServiceClient = new BlobServiceClient(ConfigurationManager.AppSettings["StorageConnectionString"].ToString());
+                BlobServiceClient blobServiceClient = new BlobServiceClient(_configuration["StorageConnectionString"]);
 
                 blobContainer = blobServiceClient.GetBlobContainerClient(blobContainerName);
                 await blobContainer.CreateIfNotExistsAsync(PublicAccessType.Blob);
@@ -94,19 +99,23 @@ namespace WebApp_Storage_DotNet.Controllers
         /// - UploadFromFileAsync Method: https://msdn.microsoft.com/en-us/library/azure/microsoft.windowsazure.storage.blob.cloudpageblob.uploadfromfileasync.aspx
         /// </summary> 
         [HttpPost]
-        public async Task<ActionResult> UploadAsync()
+        public async Task<IActionResult> UploadAsync()
         {
             try
             {
-                HttpFileCollectionBase files = Request.Files;
+                var files = Request.Form.Files;
                 int fileCount = files.Count;
 
                 if (fileCount > 0)
                 {
                     for (int i = 0; i < fileCount; i++)
                     {
-                        BlobClient blob = blobContainer.GetBlobClient(GetRandomBlobName(files[i].FileName));
-                        await blob.UploadAsync(files[i].FileName);
+                        var file = files[i];
+                        BlobClient blob = blobContainer.GetBlobClient(GetRandomBlobName(file.FileName));
+                        using (var stream = file.OpenReadStream())
+                        {
+                            await blob.UploadAsync(stream, overwrite: true);
+                        }
                     }
                 }
                 return RedirectToAction("Index");
@@ -125,7 +134,7 @@ namespace WebApp_Storage_DotNet.Controllers
         /// - Delete Blobs: https://azure.microsoft.com/en-us/documentation/articles/storage-dotnet-how-to-use-blobs/#delete-blobs
         /// </summary> 
         [HttpPost]
-        public async Task<ActionResult> DeleteImage(string name)
+        public async Task<IActionResult> DeleteImage(string name)
         {
             try
             {
@@ -151,7 +160,7 @@ namespace WebApp_Storage_DotNet.Controllers
         /// - Delete Blobs: https://azure.microsoft.com/en-us/documentation/articles/storage-dotnet-how-to-use-blobs/#delete-blobs
         /// </summary> 
         [HttpPost]
-        public async Task<ActionResult> DeleteAll()
+        public async Task<IActionResult> DeleteAll()
         {
             try
             {
