@@ -320,3 +320,4 @@ ASALocalRun/
 *.binlog
 /ImageSource
 /WebApp-Storage-DotNet/azurite-data
+/azurite-data
