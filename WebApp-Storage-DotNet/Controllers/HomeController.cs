@@ -17,7 +17,9 @@ namespace WebApp_Storage_DotNet.Controllers
     using System.Collections.Generic;
     using System.IO;
     using System.Threading.Tasks;
+    using Microsoft.AspNetCore.Http.Features;
     using Microsoft.AspNetCore.Mvc;
+    using Microsoft.AspNetCore.WebUtilities;
     using Microsoft.Extensions.Configuration;
     using Azure.Storage.Blobs;
     using Azure.Storage.Blobs.Models;
@@ -51,6 +53,20 @@ namespace WebApp_Storage_DotNet.Controllers
             _configuration = configuration;
         }
 
+        /// <summary>
+        /// Initialise le conteneur Blob si nécessaire
+        /// </summary>
+        private async Task<BlobContainerClient> GetBlobContainerAsync()
+        {
+            if (blobContainer == null)
+            {
+                BlobServiceClient blobServiceClient = new BlobServiceClient(_configuration["StorageConnectionString"]);
+                blobContainer = blobServiceClient.GetBlobContainerClient(blobContainerName);
+                await blobContainer.CreateIfNotExistsAsync(PublicAccessType.Blob);
+            }
+            return blobContainer;
+        }
+
         /// <summary> 
         /// Task<ActionResult> Index() 
         /// Documentation References:  
@@ -63,24 +79,14 @@ namespace WebApp_Storage_DotNet.Controllers
         {
             try
             {
-                // Retrieve storage account information from connection string
-                // How to create a storage connection string - http://msdn.microsoft.com/en-us/library/azure/ee758697.aspx
-                BlobServiceClient blobServiceClient = new BlobServiceClient(_configuration["StorageConnectionString"]);
-
-                blobContainer = blobServiceClient.GetBlobContainerClient(blobContainerName);
-                await blobContainer.CreateIfNotExistsAsync(PublicAccessType.Blob);
-
-                // To view the uploaded blob in a browser, you have two options. The first option is to use a Shared Access Signature (SAS) token to delegate  
-                // access to the resource. See the documentation links at the top for more information on SAS. The second approach is to set permissions  
-                // to allow public access to blobs in this container. Comment the line below to not use this approach and to use SAS. Then you can view the image  
-                // using: https://[InsertYourStorageAccountNameHere].blob.core.windows.net/webappstoragedotnet-imagecontainer/FileName 
+                var container = await GetBlobContainerAsync();
 
                 // Gets all Block Blobs in the blobContainerName and passes them to the view
                 List<Uri> allBlobs = new List<Uri>();
-                foreach (BlobItem blob in blobContainer.GetBlobs())
+                foreach (BlobItem blob in container.GetBlobs())
                 {
                     if (blob.Properties.BlobType == BlobType.Block)
-                        allBlobs.Add(blobContainer.GetBlobClient(blob.Name).Uri);
+                        allBlobs.Add(container.GetBlobClient(blob.Name).Uri);
                 }
 
                 return View(allBlobs);
@@ -94,15 +100,17 @@ namespace WebApp_Storage_DotNet.Controllers
         }
 
         /// <summary> 
-        /// Task<ActionResult> UploadAsync() 
+        /// Task<ActionResult> Upload() 
         /// Documentation References:  
         /// - UploadFromFileAsync Method: https://msdn.microsoft.com/en-us/library/azure/microsoft.windowsazure.storage.blob.cloudpageblob.uploadfromfileasync.aspx
         /// </summary> 
         [HttpPost]
-        public async Task<IActionResult> UploadAsync()
+        [RequestFormLimits(MultipartBodyLengthLimit = 268435456, ValueLengthLimit = int.MaxValue)]
+        public async Task<IActionResult> Upload()
         {
             try
             {
+                var container = await GetBlobContainerAsync();
                 var files = Request.Form.Files;
                 int fileCount = files.Count;
 
@@ -111,7 +119,7 @@ namespace WebApp_Storage_DotNet.Controllers
                     for (int i = 0; i < fileCount; i++)
                     {
                         var file = files[i];
-                        BlobClient blob = blobContainer.GetBlobClient(GetRandomBlobName(file.FileName));
+                        BlobClient blob = container.GetBlobClient(GetRandomBlobName(file.FileName));
                         using (var stream = file.OpenReadStream())
                         {
                             await blob.UploadAsync(stream, overwrite: true);
@@ -138,10 +146,11 @@ namespace WebApp_Storage_DotNet.Controllers
         {
             try
             {
+                var container = await GetBlobContainerAsync();
                 Uri uri = new Uri(name);
                 string filename = Path.GetFileName(uri.LocalPath);
 
-                var blob = blobContainer.GetBlobClient(filename);
+                var blob = container.GetBlobClient(filename);
                 await blob.DeleteIfExistsAsync();
 
                 return RedirectToAction("Index");
@@ -164,11 +173,12 @@ namespace WebApp_Storage_DotNet.Controllers
         {
             try
             {
-                foreach (var blob in blobContainer.GetBlobs())
+                var container = await GetBlobContainerAsync();
+                foreach (var blob in container.GetBlobs())
                 {
                     if (blob.Properties.BlobType == BlobType.Block)
                     {
-                        await blobContainer.DeleteBlobIfExistsAsync(blob.Name);
+                        await container.DeleteBlobIfExistsAsync(blob.Name);
                     }
                 }
 
