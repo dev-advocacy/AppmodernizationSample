@@ -22,25 +22,25 @@ This sample application creates a web photo gallery that allows you to host and 
 
 This Azure Blob Storage Photo Gallery Web Application uses ASP.NET Core MVC targeting .NET 10. The sample uses the asynchronous programming model to demonstrate how to call the Storage Service using the Azure Storage .NET client library's asynchronous APIs.
 
-## ? Features
+## Features
 
 ### Image Management
-- ? Upload multiple images simultaneously (up to 256 MB per file)
-- ? View images in thumbnail mode (159x159 pixels)
-- ? Toggle to view images in original size
-- ? Full-screen modal viewer for individual images
-- ? Delete individual images
-- ? Delete all images at once
+- Upload multiple images simultaneously (up to 256 MB per file)
+- View images in thumbnail mode (159x159 pixels)
+- Toggle to view images in original size
+- Full-screen modal viewer for individual images
+- Delete individual images
+- Delete all images at once
 
 ### Technical Features
-- ? Asynchronous upload and deletion
-- ? Responsive design using Bootstrap
-- ? Client-side file validation
-- ? Large file upload support (256 MB limit)
-- ? Azure Blob Storage integration
-- ? Local development with Azurite emulator
+- Asynchronous upload and deletion
+- Responsive design using Bootstrap
+- Client-side file validation
+- Large file upload support (256 MB limit)
+- Azure Blob Storage integration
+- Local development with Azurite emulator
 
-## ?? Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -89,7 +89,7 @@ This Azure Blob Storage Photo Gallery Web Application uses ASP.NET Core MVC targ
    - Click on any image to view in full-screen modal
    - Delete individual images or all at once
 
-?? **For detailed setup instructions, see [SETUP_GUIDE.md](SETUP_GUIDE.md)**
+?**For detailed setup instructions, see [SETUP_GUIDE.md](SETUP_GUIDE.md)**
 
 ## Running this sample
 
@@ -111,7 +111,7 @@ This configuration automatically connects to Azurite running on default ports.
 
 1. Right-click the project in Solution Explorer
 2. Select **Publish...**
-3. Choose **Azure** ? **Azure App Service (Linux)** or **Azure App Service (Windows)**
+3. Choose **Azure** **Azure App Service (Linux)** or **Azure App Service (Windows)**
 4. Sign in to your Azure account
 5. Create a new App Service or select an existing one
 6. Click **Publish**
@@ -168,7 +168,7 @@ When deploying to Azure, you **must** update the connection string to use a real
 2. Create or select a Storage Account
 3. Go to **Access keys** and copy a connection string
 4. Configure your App Service with the connection string:
-   - Go to your App Service ? **Configuration** ? **Application settings**
+   - Go to your App Service **Configuration** **Application settings**
    - Add/Update `StorageConnectionString` with your connection string
 
 **Security Best Practice:** Use **Managed Identity** instead of connection strings in production:
@@ -180,7 +180,7 @@ var blobServiceClient = new BlobServiceClient(
 );
 ```
 
-## ?? More Information
+## More Information
 
 ### Documentation
 - [What is a Storage Account](https://docs.microsoft.com/azure/storage/common/storage-account-overview)
@@ -204,31 +204,22 @@ var blobServiceClient = new BlobServiceClient(
 - [Troubleshoot Azure Blob Storage](https://docs.microsoft.com/azure/storage/common/storage-monitoring-diagnosing-troubleshooting)
 - [Common issues with Azurite](https://github.com/Azure/Azurite/wiki/Troubleshooting)
 
-## ?? Contributing
 
-This project welcomes contributions and suggestions. Most contributions require you to agree to a Contributor License Agreement (CLA) declaring that you have the right to, and actually do, grant us the rights to use your contribution.
-
-## ?? License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## ?? Support
 
-If you encounter any issues:
-1. Check the [SETUP_GUIDE.md](SETUP_GUIDE.md) for detailed troubleshooting
-2. Search [existing issues](https://github.com/Azure-Samples/storage-blobs-dotnet-webapp/issues)
-3. Create a [new issue](https://github.com/Azure-Samples/storage-blobs-dotnet-webapp/issues/new) if needed
-
-## ?? Project Status
+## Project Status
 
 **Current Version:** .NET 10 (upgrade-to-NET10 branch)
 **Status:** Active Development
 
 ### Recent Updates
-- ? Upgraded from .NET Framework 4.5 to .NET 10
-- ? Migrated from classic Azure Storage SDK to modern Azure.Storage.Blobs v12
-- ? Added toggle feature for viewing images in original size
-- ? Added full-screen modal image viewer
-- ? Modernized UI with improved responsive design
-- ? Replaced Azure Storage Emulator with Azurite
-- ? Enhanced file upload limits (up to 256 MB)
+- Upgraded from .NET Framework 4.5 to .NET 10
+- Migrated from classic Azure Storage SDK to modern Azure.Storage.Blobs v12
+- Added toggle feature for viewing images in original size
+- Added full-screen modal image viewer
+- Modernized UI with improved responsive design
+- Replaced Azure Storage Emulator with Azurite
+- Enhanced file upload limits (up to 256 MB)
