@@ -50,13 +50,24 @@
         <button type="button" id="toggleViewBtn" class="view-toggle-btn" onclick="toggleImageView(event)">
             <span id="toggleText">📐 Afficher en Taille Originale</span>
         </button>
+        <button type="button" class="view-toggle-btn" onclick="debugImages()" style="margin-left: 10px;">
+            🔍 Debug Images
+        </button>
+        <button type="button" class="view-toggle-btn" onclick="forceLoadAll()" style="margin-left: 10px;">
+            ⚡ Force Load All
+        </button>
     </div>
 
     <div id="galleryContainer" class="gallery-container">
         @foreach (var item in Model)
         {
             <div class="imageBlock">
-                <img class="thumb" src="@item" alt="images" onclick="openModal('@item')" /><br />
+                <img class="thumb lazy-load" 
+                     data-src="@item" 
+                     src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='159' height='159'%3E%3Crect fill='%23f0f0f0' width='159' height='159'/%3E%3Ctext x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999' font-family='sans-serif' font-size='14'%3ELoading...%3C/text%3E%3C/svg%3E"
+                     alt="images" 
+                     loading="lazy"
+                     onclick="openModal(this.dataset.src || this.src)" /><br />
                 <div class="deleteDiv"><img class="deleteIcon" src="~/images/deleteImage.png" title="Delete Image" onclick="deleteImage('@item');" /></div>
             </div>
         }
@@ -121,6 +132,15 @@
         images.forEach(function(img) {
             if (isOriginalSize) {
                 img.classList.add('original-size');
+                // Ensure lazy loaded images are loaded when switching to original size
+                if (img.classList.contains('lazy-load')) {
+                    var src = img.dataset.src;
+                    if (src) {
+                        img.src = src;
+                        img.classList.remove('lazy-load');
+                        img.classList.add('loaded');
+                    }
+                }
             } else {
                 img.classList.remove('original-size');
             }
@@ -135,12 +155,92 @@
         }
     }
 
+    // Debug function to inspect all images
+    function debugImages() {
+        console.clear();
+        console.log('=== 🔍 IMAGE DEBUG INFO ===');
+        
+        var images = document.querySelectorAll('.thumb');
+        console.log('Total images:', images.length);
+        
+        images.forEach(function(img, index) {
+            console.log('\n--- Image #' + (index + 1) + ' ---');
+            console.log('data-src:', img.dataset.src);
+            console.log('src:', img.src);
+            console.log('Classes:', img.className);
+            console.log('Natural width:', img.naturalWidth);
+            console.log('Natural height:', img.naturalHeight);
+            console.log('Display width:', img.width);
+            console.log('Display height:', img.height);
+            console.log('Complete:', img.complete);
+            
+            // Check if image is loaded
+            if (img.naturalWidth === 0 && img.naturalHeight === 0) {
+                console.warn('⚠️ Image not loaded or broken!');
+                
+                // Try to load it manually
+                var testImg = new Image();
+                testImg.onload = function() {
+                    console.log('✅ Test load successful for image #' + (index + 1));
+                };
+                testImg.onerror = function() {
+                    console.error('❌ Test load FAILED for image #' + (index + 1) + ':', img.dataset.src);
+                };
+                testImg.src = img.dataset.src;
+            }
+        });
+        
+        console.log('\n=== END DEBUG INFO ===');
+    }
+
+    // Force load all images
+    function forceLoadAll() {
+        console.log('⚡ Force loading all images...');
+        var images = document.querySelectorAll('img.lazy-load, img.thumb');
+        var count = 0;
+        
+        images.forEach(function(img, index) {
+            var src = img.dataset.src || img.getAttribute('data-src');
+            if (src && img.classList.contains('lazy-load')) {
+                console.log('Loading #' + (index + 1) + ':', src);
+                
+                var tempImg = new Image();
+                tempImg.onload = function() {
+                    img.src = src;
+                    img.classList.add('loaded');
+                    img.classList.remove('lazy-load');
+                    count++;
+                    console.log('✅ Loaded ' + count + '/' + images.length);
+                };
+                tempImg.onerror = function() {
+                    img.classList.add('error');
+                    console.error('❌ Failed to load:', src);
+                };
+                tempImg.src = src;
+            }
+        });
+    }
+
     // Ouvrir la modal avec l'image en taille originale
     function openModal(imageUrl) {
         var modal = document.getElementById('imageModal');
         var modalImg = document.getElementById('modalImage');
         modal.style.display = 'block';
-        modalImg.src = imageUrl;
+        
+        // Show loading state
+        modalImg.style.opacity = '0.5';
+        
+        // Load the image
+        var tempImg = new Image();
+        tempImg.onload = function() {
+            modalImg.src = imageUrl;
+            modalImg.style.opacity = '1';
+        };
+        tempImg.onerror = function() {
+            console.error('Failed to load modal image:', imageUrl);
+            modalImg.alt = 'Failed to load image';
+        };
+        tempImg.src = imageUrl;
     }
 
     // Fermer la modal
@@ -163,5 +263,129 @@
             closeModal();
         }
     });
+
+    // Lazy Loading Implementation
+    (function() {
+        console.log('🚀 Initializing Lazy Loading...');
+        
+        // Check if Intersection Observer is supported
+        if ('IntersectionObserver' in window) {
+            console.log('✅ Intersection Observer supported');
+            
+            // Create Intersection Observer for lazy loading
+            const imageObserver = new IntersectionObserver(function(entries, observer) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        console.log('📸 Image entering viewport:', img.dataset.src);
+                        loadImage(img);
+                        observer.unobserve(img);
+                    }
+                });
+            }, {
+                // Start loading images 200px before they enter the viewport
+                rootMargin: '200px',
+                threshold: 0.01
+            });
+
+            // Function to load an image
+            function loadImage(img) {
+                const src = img.dataset.src;
+                if (!src) {
+                    console.warn('⚠️ No data-src attribute found for image');
+                    return;
+                }
+
+                console.log('⏳ Loading image:', src);
+
+                // Create a new image to preload
+                const tempImg = new Image();
+                tempImg.onload = function() {
+                    console.log('✅ Image loaded successfully:', src);
+                    img.src = src;
+                    img.classList.add('loaded');
+                    img.classList.remove('lazy-load');
+                };
+                tempImg.onerror = function() {
+                    console.error('❌ Failed to load image:', src);
+                    img.classList.add('error');
+                    img.title = 'Failed to load: ' + src;
+                    // Try to set a broken image indicator
+                    img.alt = '⚠️ Failed to load image';
+                };
+                tempImg.src = src;
+            }
+
+            // Observe all lazy load images
+            function observeImages() {
+                const lazyImages = document.querySelectorAll('img.lazy-load');
+                console.log('🖼️ Found ' + lazyImages.length + ' lazy images to observe');
+                
+                lazyImages.forEach(function(img, index) {
+                    console.log('👁️ Observing image #' + (index + 1) + ':', img.dataset.src);
+                    imageObserver.observe(img);
+                });
+                
+                // Force load images that are already visible
+                lazyImages.forEach(function(img) {
+                    const rect = img.getBoundingClientRect();
+                    const isVisible = (
+                        rect.top >= 0 &&
+                        rect.left >= 0 &&
+                        rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) &&
+                        rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+                    );
+                    
+                    if (isVisible) {
+                        console.log('👀 Image already visible, loading immediately:', img.dataset.src);
+                        loadImage(img);
+                        imageObserver.unobserve(img);
+                    }
+                });
+            }
+
+            // Initialize when DOM is ready
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', observeImages);
+            } else {
+                observeImages();
+            }
+        } else {
+            console.warn('⚠️ Intersection Observer not supported - using fallback');
+            
+            // Fallback for browsers without Intersection Observer support
+            function lazyLoadFallback() {
+                const lazyImages = document.querySelectorAll('img.lazy-load');
+                console.log('🖼️ Loading ' + lazyImages.length + ' images (fallback mode)');
+                
+                lazyImages.forEach(function(img, index) {
+                    const src = img.dataset.src;
+                    if (src) {
+                        console.log('⏳ Loading image #' + (index + 1) + ':', src);
+                        
+                        const tempImg = new Image();
+                        tempImg.onload = function() {
+                            console.log('✅ Loaded:', src);
+                            img.src = src;
+                            img.classList.add('loaded');
+                            img.classList.remove('lazy-load');
+                        };
+                        tempImg.onerror = function() {
+                            console.error('❌ Failed:', src);
+                            img.classList.add('error');
+                        };
+                        tempImg.src = src;
+                    }
+                });
+            }
+
+            // Load all images immediately if Intersection Observer is not supported
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', lazyLoadFallback);
+            } else {
+                lazyLoadFallback();
+            }
+        }
+    })();
 
 </script>
